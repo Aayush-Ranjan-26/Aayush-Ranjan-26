@@ -128,6 +128,81 @@ $ _
 
 <img src="./assets/wave.svg" width="100%" alt="">
 
+### `$ ls ~/projects --detail`
+
+<img src="./assets/projects.svg" width="100%" alt="animated project cards">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌱 [GreenPulse](https://github.com/Aayush-Ranjan-26/greenpulse)
+
+Responsive sustainability-focused web application built during a hackathon.
+
+`web` `hackathon`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🎬 [TubeTome](https://github.com/Aayush-Ranjan-26/TubeTome)
+
+Full-stack automation bridge that imports YouTube playlists into NotebookLM.
+
+`React` `Express` `Playwright` `Supabase` `YouTube API`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### 🏠 [Boston House Price Prediction](https://github.com/Aayush-Ranjan-26/Boston-House-Price-Prediction)
+
+Regression model with scikit-learn pipelines, feature scaling via `scaler.pkl`,
+and model persistence for real-time inference through `run.py`.
+
+`scikit-learn` `regression` `MLOps`
+
+</td>
+<td valign="top">
+
+#### 💰 Finance Tracker
+
+Full-stack personal finance app — RESTful backend APIs, interactive UI and an
+automated test suite with structured reports.
+
+`full-stack` `REST` `testing`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### 🛡️ PulseGuard
+
+Automated infrastructure health sentinel and incident response pipeline.
+
+`monitoring` `automation`
+
+</td>
+<td valign="top">
+
+#### 📄 DocuFlow AI
+
+Automated local document summarizer and organizer, powered by local models.
+
+`local AI` `Python`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<a href="https://github.com/Aayush-Ranjan-26?tab=repositories"><img src="https://img.shields.io/badge/browse_all_repositories-0d1117?style=for-the-badge&logo=github&logoColor=3fb950" alt="All repos"></a>
+</div>
+
+<img src="./assets/wave.svg" width="100%" alt="">
+
 ### `$ cat ./credentials.log`
 
 <img src="./assets/credentials.svg" width="100%" alt="animated education and certifications timeline">
